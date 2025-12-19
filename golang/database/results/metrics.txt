@@ -1,0 +1,7 @@
+Database Benchmark - Go
+======================
+Total execution time: 1373.99 ms
+Insert time (10,000 records): 428.58 ms
+Read time (count): 0.00 ms
+Delete time: 410.50 ms
+Records processed: 10000

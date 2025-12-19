@@ -1,0 +1,9 @@
+
+Database Benchmark - JavaScript (Node.js)
+=========================================
+Total execution time: 1071.56 ms
+Insert time (10,000 records): 700.90 ms
+Read time (count): 0.57 ms
+Delete time: 73.28 ms
+Records processed: 10000
+    

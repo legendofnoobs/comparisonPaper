@@ -1,0 +1,7 @@
+
+File I/O Benchmark - JavaScript (Node.js)
+==========================================
+Execution time: 30.20 ms
+Lines processed: 100000
+Total sum: 5000050000.00
+    

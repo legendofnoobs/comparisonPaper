@@ -1,0 +1,61 @@
+SQLite Database Benchmark - Dart
+================================
+Date: 2025-12-19 13:47:21.251478
+Successful Runs: 3
+Database: SQLite via sqlite3 package
+Records per run: 10,000
+
+AVERAGE RESULTS:
+Database Benchmark - Dart (SQLite)
+==================================
+Total execution time: 2024.00 ms
+Insert time (10,000 records): 424.33 ms
+Read time (count): 1.33 ms
+Delete time: 408.00 ms
+Records processed: 10000
+Peak memory usage: 0 KB
+Operations per second: 14837.58
+Insert speed: 23566.38 records/second
+Transaction time per record: 0.0424 ms
+
+
+INDIVIDUAL RUNS:
+
+Run 1:
+Database Benchmark - Dart (SQLite)
+==================================
+Total execution time: 1934.00 ms
+Insert time (10,000 records): 458.00 ms
+Read time (count): 4.00 ms
+Delete time: 415.00 ms
+Records processed: 10000
+Peak memory usage: 0 KB
+Operations per second: 15511.89
+Insert speed: 21834.06 records/second
+Transaction time per record: 0.0458 ms
+
+Run 2:
+Database Benchmark - Dart (SQLite)
+==================================
+Total execution time: 2055.00 ms
+Insert time (10,000 records): 408.00 ms
+Read time (count): 0.00 ms
+Delete time: 404.00 ms
+Records processed: 10000
+Peak memory usage: 0 KB
+Operations per second: 14598.54
+Insert speed: 24509.80 records/second
+Transaction time per record: 0.0408 ms
+
+Run 3:
+Database Benchmark - Dart (SQLite)
+==================================
+Total execution time: 2083.00 ms
+Insert time (10,000 records): 407.00 ms
+Read time (count): 0.00 ms
+Delete time: 405.00 ms
+Records processed: 10000
+Peak memory usage: 0 KB
+Operations per second: 14402.30
+Insert speed: 24570.02 records/second
+Transaction time per record: 0.0407 ms

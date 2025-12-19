@@ -1,0 +1,16 @@
+Sorting Benchmark - Dart
+=======================
+Execution time: 663.00 ms
+Memory before: 170880 KB
+Memory after: 181956 KB
+Memory diff: 11076 KB
+Array sorted: true
+First element: -1000000
+Last element: 999998
+
+--- Performance Analysis ---
+Array size: 1000000 elements
+Sorting algorithm: TimSort (Dart's default)
+Random number range: [-1,000,000, 1,000,000)
+Environment: Windows
+Timestamp: 2025-12-19 12:55:42.641971

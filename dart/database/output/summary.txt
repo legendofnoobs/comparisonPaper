@@ -1,0 +1,13 @@
+Database Benchmark Summary
+=========================
+Date: 2025-12-19 13:47:21.286339
+Language: Dart
+Database: SQLite
+Package: sqlite3
+Successful Runs: 3
+Average Total Time: 2024.00 ms
+Average Insert Time: 424.33 ms
+Average Insert Speed: 23566.38 records/sec
+Average Records: 10000
+Average Memory: 0 KB
+Status: COMPLETED

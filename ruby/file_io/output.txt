@@ -1,0 +1,8 @@
+File I/O Benchmark Results
+==========================
+Lines processed: 100000
+Total sum: 5000050000.00
+Average value: 50000.50
+Min value: 1.0
+Max value: 100000.0
+File size: 688895 bytes

@@ -1,0 +1,6 @@
+Performance Metrics
+==================
+Execution time: 105.72 ms
+Throughput: 945868.87 lines/second
+Processing speed: 0.00 ms/line
+Memory usage: ~10.00 MB estimated

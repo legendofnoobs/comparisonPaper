@@ -1,0 +1,9 @@
+Word Frequency Benchmark - Dart
+==============================
+Execution time: 56.00 ms
+Total words: 49000
+Unique words: 84
+Most frequent word: "is" (2500 times)
+File size: 299000 bytes
+Words per second: 875000.00
+Vocabulary richness: 0.17%

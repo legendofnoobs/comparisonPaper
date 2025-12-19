@@ -1,0 +1,9 @@
+Sorting Benchmark - Go
+=====================
+Execution time: 85.58 ms
+Memory before: 158 KB
+Memory after: 7988 KB
+Memory diff: 7830 KB
+Array sorted: true
+First element: -1000000
+Last element: 999999

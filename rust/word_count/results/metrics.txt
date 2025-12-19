@@ -1,0 +1,5 @@
+Word Frequency Benchmark - Rust
+==============================
+Execution time: 24.33 ms
+Total unique words: 77
+Most frequent word: 'the' (3000 times)

@@ -1,0 +1,7 @@
+
+Word Frequency Benchmark - JavaScript (Node.js)
+================================================
+Execution time: 22.66 ms
+Total unique words: 78
+Most frequent word: 'the' (5000 times)
+    

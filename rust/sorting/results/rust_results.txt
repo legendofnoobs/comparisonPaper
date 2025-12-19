@@ -1,0 +1,10 @@
+Sorting Benchmark - Rust
+========================
+Execution time: 34.58 ms
+Memory before: 16064 KB
+Memory after: 20088 KB
+Memory diff: 4024 KB
+Array sorted: true
+First element: -999997
+Last element: 999999
+Array size: 1000000

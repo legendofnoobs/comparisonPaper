@@ -1,0 +1,13 @@
+Top 10 Most Frequent Words:
+==============================
+
+1. "is": 2500 times
+2. "in": 1500 times
+3. "the": 1500 times
+4. "dart": 1500 times
+5. "apps": 1000 times
+6. "dolor": 1000 times
+7. "ut": 1000 times
+8. "a": 1000 times
+9. "laboris": 500 times
+10. "do": 500 times

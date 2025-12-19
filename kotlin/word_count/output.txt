@@ -1,0 +1,12 @@
+Top 10 Most Frequent Words:
+
+1. the: 5000
+2. in: 3000
+3. is: 3000
+4. kotlin: 3000
+5. dolor: 2000
+6. ut: 2000
+7. a: 2000
+8. of: 2000
+9. java: 2000
+10. library: 2000

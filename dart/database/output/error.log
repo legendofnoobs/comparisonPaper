@@ -1,0 +1,7 @@
+Database Benchmark Error
+=======================
+Date: 2025-12-19 13:43:35.160345
+Error: Invalid argument(s): Couldn't resolve native function 'sqlite3_initialize' in 'package:sqlite3/src/ffi/libsqlite3.g.dart' : No asset with id 'package:sqlite3/src/ffi/libsqlite3.g.dart' found. No available native assets. Attempted to fallback to process lookup. None of the loaded modules contained the requested symbol 'sqlite3_initialize'..
+
+Directory: D:\7awsaba\masters\theory of PL\comparisonPaper\dart\database
+DLL Check: FOUND

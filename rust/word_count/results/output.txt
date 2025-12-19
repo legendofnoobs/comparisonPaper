@@ -1,0 +1,12 @@
+Top 10 Most Frequent Words:
+
+1. the: 3000
+2. in: 3000
+3. ut: 2000
+4. without: 2000
+5. a: 2000
+6. dolor: 2000
+7. is: 2000
+8. amet: 1000
+9. quis: 1000
+10. rust: 1000

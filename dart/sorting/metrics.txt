@@ -1,0 +1,9 @@
+Sorting Benchmark - Dart
+=======================
+Execution time: 663.00 ms
+Memory before: 170880 KB
+Memory after: 181956 KB
+Memory diff: 11076 KB
+Array sorted: true
+First element: -1000000
+Last element: 999998

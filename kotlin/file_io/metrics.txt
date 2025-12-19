@@ -1,0 +1,5 @@
+File I/O Benchmark - Kotlin
+===========================
+Execution time: 107 ms
+Lines processed: 100000
+Total sum: 5000050000.00

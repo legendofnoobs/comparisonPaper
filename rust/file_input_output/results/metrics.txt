@@ -1,0 +1,5 @@
+File I/O Benchmark - Rust
+========================
+Execution time: 454.25 ms
+Lines processed: 100000
+Total sum: 5000050000.00

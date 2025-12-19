@@ -1,0 +1,9 @@
+Sorting Benchmark - Kotlin
+=========================
+Execution time: 272 ms
+Memory before: 2577 KB
+Memory after: 45298 KB
+Memory diff: 42721 KB
+Array sorted: true
+First element: -999999
+Last element: 999998

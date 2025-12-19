@@ -1,0 +1,18 @@
+WORD FREQUENCY ANALYSIS
+=========================
+
+Total words: 97000
+Unique words: 83
+
+TOP 10 MOST FREQUENT WORDS:
+------------------------------
+1. in                4000 (4.12%)
+2. an                3000 (3.09%)
+3. ruby              3000 (3.09%)
+4. is                3000 (3.09%)
+5. the               3000 (3.09%)
+6. programming       2000 (2.06%)
+7. dolor             2000 (2.06%)
+8. ut                2000 (2.06%)
+9. culpa             1000 (1.03%)
+10. counter          1000 (1.03%)

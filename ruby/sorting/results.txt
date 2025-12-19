@@ -1,0 +1,21 @@
+Sorting Benchmark - Ruby
+======================
+
+Configuration:
+- Array size: 1,000,000 integers
+- Value range: -1,000,000 to 999,999
+- Ruby version: 3.4.8
+
+Results:
+- Execution time: 441.99 ms
+- Memory before: 0.02 MB
+- Memory after generation: 0.03 MB  
+- Memory after sort: 0.03 MB
+- Peak memory increase: 0.01 MB
+- Array sorted correctly: true
+- First element: -999998
+- Last element: 999998
+
+Performance:
+- Speed: 2262514 integers per second
+- Time per element: 0.442 ns per element

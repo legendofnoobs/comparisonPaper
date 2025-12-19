@@ -1,0 +1,5 @@
+Word Frequency Benchmark - Go
+=============================
+Execution time: 50.65 ms
+Total unique words: 81
+Most frequent word: 'the' (3000 times)

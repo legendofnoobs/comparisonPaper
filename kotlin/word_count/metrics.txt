@@ -1,0 +1,6 @@
+Word Frequency Benchmark - Kotlin
+=================================
+Execution time: 185 ms
+Total unique words: 83
+Total words: 99000
+Most frequent word: 'the' (5000 times)

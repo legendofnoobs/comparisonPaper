@@ -1,0 +1,18 @@
+WORD COUNT BENCHMARK - RUBY
+===========================
+
+Performance Summary:
+- Execution time: 85.72 ms
+- Processing speed: 7279.49 KB/s
+
+File Information:
+- Input file: wordcount_input.txt
+- Output file: wordcount_output.txt
+- Input size: 639000 bytes
+- Output size: 506 bytes
+
+Text Statistics:
+- Lines in input: 10000
+- Characters in input: 629000
+
+Generated: 2025-12-19 12:22:44 +0200

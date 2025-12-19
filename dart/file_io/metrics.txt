@@ -1,0 +1,7 @@
+File I/O Benchmark - Dart
+========================
+Execution time: 43.00 ms
+Lines processed: 100000
+Total sum: 5000050000.00
+File size: 588895 bytes
+Average line processing time: 0.0004 ms/line

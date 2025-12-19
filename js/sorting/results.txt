@@ -1,0 +1,11 @@
+
+Sorting Benchmark - JavaScript (Node.js)
+========================================
+Execution time: 286.36 ms
+Memory before: 3906 KB
+Memory after: 25263 KB
+Memory diff: 21357 KB
+Array sorted: true
+First element: -999994
+Last element: 999997
+    
